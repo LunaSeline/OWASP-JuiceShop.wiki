@@ -1,2 +1,2 @@
 ### **ABOUT OWASP Juice Shop**
-### **TASK-1 : Score-Board**
+[**TASK-1 : Score-Board**](https://github.com/LunaSeline/OWASP-JuiceShop/wiki#task-1-finding-the-score-board)
