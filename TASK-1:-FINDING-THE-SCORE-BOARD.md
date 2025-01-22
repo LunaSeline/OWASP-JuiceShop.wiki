@@ -33,5 +33,5 @@ This section demonstrates how to locate the scoreboard functionality in a web ap
 ![image](https://github.com/user-attachments/assets/823ab8bc-22a6-4270-81f4-07606480a7bc)
 
 ***
-## HOW DOES THIS WORK?
+## How Does This Work?
 We're analyzing the client-side code of a web application to uncover hidden features or functionalities (like a scoreboard). Many web applications unintentionally expose internal links or resources in their code, which attackers or testers can leverage.
