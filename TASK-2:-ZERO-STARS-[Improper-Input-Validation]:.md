@@ -1,5 +1,3 @@
-# TASK 2: ZERO STARS [Improper Input Validation]:
-
 ## Introduction: 
 **What is Improper Input Validation?**
 
